@@ -1,4 +1,3 @@
-##Agenda for User Testing Sessions
 ###June 2016
 
 1. Background
