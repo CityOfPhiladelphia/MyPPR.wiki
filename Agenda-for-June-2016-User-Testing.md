@@ -1,15 +1,19 @@
 ###June 2016
 
-1. Background //
+1. Background
 
 2. User Testing my-ppr.com - Staff
 
-     a. Login & Change Password //
-     b. Add new program //
-     c. Edit current amenities //
-     d. Edit existing program //
-     e. Add new attendance //
+     a. Login & Change Password
+     
+     b. Add new program
+     
+     c. Edit current amenities
+     
+     d. Edit existing program
+     
+     e. Add new attendance
 
-3. User Testing - Participant/Parent //
+3. User Testing - Participant/Parent
 
-     a. Show interest in new program //
+     a. Show interest in new program
