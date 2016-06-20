@@ -20,4 +20,6 @@
 
 4. Feedback
 
-      a. What's missing
+      a. What is missing?
+     
+      b. What is unnecessary?
